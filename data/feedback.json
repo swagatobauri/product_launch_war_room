@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "user": "user_4521",
+    "date": "2026-03-28",
+    "text": "app keeps crashing when i try to upload pics wtf",
+    "platform": "Android"
+  },
+  {
+    "id": 2,
+    "user": "user_8832",
+    "date": "2026-03-25",
+    "text": "love the new filters! upload is super fast now",
+    "platform": "iOS"
+  },
+  {
+    "id": 3,
+    "user": "user_1022",
+    "date": "2026-03-26",
+    "text": "works great for my dog pics",
+    "platform": "iOS"
+  },
+  {
+    "id": 4,
+    "user": "user_7443",
+    "date": "2026-03-26",
+    "text": "amazing update guys",
+    "platform": "iOS"
+  },
+  {
+    "id": 5,
+    "user": "user_5431",
+    "date": "2026-03-27",
+    "text": "clean interface",
+    "platform": "Android"
+  },
+  {
+    "id": 6,
+    "user": "user_9981",
+    "date": "2026-03-25",
+    "text": "finally i can upload multiple at once",
+    "platform": "iOS"
+  },
+  {
+    "id": 7,
+    "user": "user_3452",
+    "date": "2026-03-27",
+    "text": "best photo app out there",
+    "platform": "iOS"
+  },
+  {
+    "id": 8,
+    "user": "user_1123",
+    "date": "2026-03-31",
+    "text": "the new upload ui is clean",
+    "platform": "iOS"
+  },
+  {
+    "id": 9,
+    "user": "user_4432",
+    "date": "2026-03-28",
+    "text": "so much faster than bfore!!!",
+    "platform": "iOS"
+  },
+  {
+    "id": 10,
+    "user": "user_7654",
+    "date": "2026-03-29",
+    "text": "no issues here, great update",
+    "platform": "iOS"
+  },
+  {
+    "id": 11,
+    "user": "user_8876",
+    "date": "2026-04-01",
+    "text": "loving the new layout",
+    "platform": "iOS"
+  },
+  {
+    "id": 12,
+    "user": "user_9921",
+    "date": "2026-04-02",
+    "text": "super sleek",
+    "platform": "iOS"
+  },
+  {
+    "id": 13,
+    "user": "user_2345",
+    "date": "2026-04-05",
+    "text": "no complaints works like a charm",
+    "platform": "Android"
+  },
+  {
+    "id": 14,
+    "user": "user_6654",
+    "date": "2026-04-06",
+    "text": "impressed with the new features",
+    "platform": "iOS"
+  },
+  {
+    "id": 15,
+    "user": "user_1234",
+    "date": "2026-04-07",
+    "text": "easy to use as always",
+    "platform": "iOS"
+  },
+  {
+    "id": 16,
+    "user": "user_4567",
+    "date": "2026-04-04",
+    "text": "love it!!! 5 stars",
+    "platform": "iOS"
+  },
+  {
+    "id": 17,
+    "user": "user_8901",
+    "date": "2026-03-25",
+    "text": "it's ok i guess",
+    "platform": "Android"
+  },
+  {
+    "id": 18,
+    "user": "user_2314",
+    "date": "2026-03-26",
+    "text": "took a bit to figure out the new button",
+    "platform": "iOS"
+  },
+  {
+    "id": 19,
+    "user": "user_5543",
+    "date": "2026-03-27",
+    "text": "meh, old one was fine",
+    "platform": "iOS"
+  },
+  {
+    "id": 20,
+    "user": "user_8871",
+    "date": "2026-03-29",
+    "text": "how do I delete a photo?",
+    "platform": "Android"
+  },
+  {
+    "id": 21,
+    "user": "user_3321",
+    "date": "2026-03-30",
+    "text": "wish there were more editing options",
+    "platform": "iOS"
+  },
+  {
+    "id": 22,
+    "user": "user_4455",
+    "date": "2026-04-01",
+    "text": "update is fine but why change the icons",
+    "platform": "Android"
+  },
+  {
+    "id": 23,
+    "user": "user_6678",
+    "date": "2026-04-03",
+    "text": "not bad",
+    "platform": "iOS"
+  },
+  {
+    "id": 24,
+    "user": "user_9900",
+    "date": "2026-04-04",
+    "text": "works fine on my ipad",
+    "platform": "iOS"
+  },
+  {
+    "id": 25,
+    "user": "user_1122",
+    "date": "2026-04-06",
+    "text": "takes up too much storage now",
+    "platform": "Android"
+  },
+  {
+    "id": 26,
+    "user": "user_3344",
+    "date": "2026-03-28",
+    "text": "its alright",
+    "platform": "Android"
+  },
+  {
+    "id": 27,
+    "user": "user_5566",
+    "date": "2026-03-28",
+    "text": "literally cant upload anything it just freezes",
+    "platform": "Android"
+  },
+  {
+    "id": 28,
+    "user": "user_7788",
+    "date": "2026-03-28",
+    "text": "fix ur app!!! crashes every single time",
+    "platform": "Android"
+  },
+  {
+    "id": 29,
+    "user": "user_9911",
+    "date": "2026-03-28",
+    "text": "android version is completely broken",
+    "platform": "Android"
+  },
+  {
+    "id": 30,
+    "user": "user_2233",
+    "date": "2026-03-28",
+    "text": "why does it suddenly take 5 mins to upload one pic",
+    "platform": "Android"
+  },
+  {
+    "id": 31,
+    "user": "user_4466",
+    "date": "2026-03-28",
+    "text": "crashes as soon as i select a photo from gallery",
+    "platform": "Android"
+  },
+  {
+    "id": 32,
+    "user": "user_6688",
+    "date": "2026-03-28",
+    "text": "freezes then closes itself. useless update",
+    "platform": "Android"
+  },
+  {
+    "id": 33,
+    "user": "user_8800",
+    "date": "2026-03-29",
+    "text": "still crashing when i upload...",
+    "platform": "Android"
+  },
+  {
+    "id": 34,
+    "user": "user_1357",
+    "date": "2026-03-29",
+    "text": "so slow now. took ages to upload my vacation photos",
+    "platform": "Android"
+  },
+  {
+    "id": 35,
+    "user": "user_2468",
+    "date": "2026-03-29",
+    "text": "can't upload on my samsung since yesterday",
+    "platform": "Android"
+  },
+  {
+    "id": 36,
+    "user": "user_3579",
+    "date": "2026-03-29",
+    "text": "fix the crashing issue!!! plz",
+    "platform": "Android"
+  },
+  {
+    "id": 37,
+    "user": "user_4680",
+    "date": "2026-03-29",
+    "text": "crashes continuously. uninstalled.",
+    "platform": "Android"
+  },
+  {
+    "id": 38,
+    "user": "user_5791",
+    "date": "2026-03-29",
+    "text": "trying to post a pic and it just spins and freezes",
+    "platform": "Android"
+  },
+  {
+    "id": 39,
+    "user": "user_6802",
+    "date": "2026-03-29",
+    "text": "i hit upload, app crashes. every. time.",
+    "platform": "Android"
+  },
+  {
+    "id": 40,
+    "user": "user_7913",
+    "date": "2026-03-30",
+    "text": "is anyone else having horrible latency?? cant upload",
+    "platform": "iOS"
+  },
+  {
+    "id": 41,
+    "user": "user_8024",
+    "date": "2026-03-30",
+    "text": "day 3 of not being able to share pics cause it crashes",
+    "platform": "Android"
+  },
+  {
+    "id": 42,
+    "user": "user_9135",
+    "date": "2026-03-30",
+    "text": "very slow and buggy since the new feture",
+    "platform": "Android"
+  },
+  {
+    "id": 43,
+    "user": "user_0246",
+    "date": "2026-03-30",
+    "text": "keeps crashing on android!!!!",
+    "platform": "Android"
+  },
+  {
+    "id": 44,
+    "user": "user_1357_a",
+    "date": "2026-03-30",
+    "text": "app freezes randomly now when scrolling",
+    "platform": "Android"
+  },
+  {
+    "id": 45,
+    "user": "user_2468_b",
+    "date": "2026-03-31",
+    "text": "still pretty slow to uplaod",
+    "platform": "Android"
+  },
+  {
+    "id": 46,
+    "user": "user_3579_c",
+    "date": "2026-04-01",
+    "text": "crashed twice today but better than yesterday",
+    "platform": "Android"
+  },
+  {
+    "id": 47,
+    "user": "user_4680_d",
+    "date": "2026-04-02",
+    "text": "uploading is getting stuck at 99%",
+    "platform": "Android"
+  },
+  {
+    "id": 48,
+    "user": "user_5791_e",
+    "date": "2026-04-03",
+    "text": "sometimes freezes if i upload more than 5 pics",
+    "platform": "Android"
+  },
+  {
+    "id": 49,
+    "user": "user_6802_f",
+    "date": "2026-03-27",
+    "text": "crashed once today",
+    "platform": "Android"
+  },
+  {
+    "id": 50,
+    "user": "user_7913_g",
+    "date": "2026-03-28",
+    "text": "why did payment fail when I bought premium??",
+    "platform": "Android"
+  }
+]
