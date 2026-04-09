@@ -8,7 +8,6 @@ def analyze_metric(metric_name, data_df):
     - Is it going up, down, or stable?
     - What's the percentage change from start to end?
     - Are there any sudden spikes (3x or more in one day)?
-    
     Return a simple dictionary with results.
     """
     print(f"Analyzing metric: {metric_name}")

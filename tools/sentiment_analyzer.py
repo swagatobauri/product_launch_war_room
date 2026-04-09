@@ -37,16 +37,13 @@ def analyze_feedback(feedback_list):
         blob = TextBlob(text)
         score = blob.sentiment.polarity
         
-
         if score > 0.1:
             positive += 1
         elif score < -0.1:
             negative += 1
             
-
             platform_breakdown[platform] = platform_breakdown.get(platform, 0) + 1
             
-
             for word in blob.words:
                 w = word.lower()
                 if len(w) > 2 and w not in stop_words:

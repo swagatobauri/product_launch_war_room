@@ -16,7 +16,6 @@ def find_anomalies(values, threshold=2.5):
     
     anomalies = []
     
-
     if std_dev == 0.0:
         return anomalies
         
